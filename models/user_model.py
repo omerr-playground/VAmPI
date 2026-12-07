@@ -8,6 +8,7 @@ from random import randrange
 from sqlalchemy.sql import text
 
 
+
 class User(db.Model):
     __tablename__ = 'users'
     id = db.Column(db.Integer, primary_key=True, unique=True, autoincrement=True)
